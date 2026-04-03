@@ -1,0 +1,277 @@
+/* =========================================================
+   R 語言翻轉教室 — Visual Enhancements
+   ========================================================= */
+
+/* ── Global / Typography ─────────────────────────────────── */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei",
+               "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.85;
+  color: #2c2c2c;
+  background-color: #f8f7f4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Jumbotron / Hero ────────────────────────────────────── */
+
+.jumbotron {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 40%, #6b3fa0 100%);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  padding: 56px 0 48px;
+}
+
+.jumbotron:after {
+  background: none;          /* remove dated tile-pattern overlay */
+}
+
+.jumbotron h1 {
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  color: #fff;
+  border-bottom: none;
+  margin-bottom: 8px;
+}
+
+.jumbotron .lead {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 0;
+  letter-spacing: 0.05em;
+}
+
+/* ── Sidebar Navigation ──────────────────────────────────── */
+
+.bs-docs-sidenav {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  border: 1px solid #e8e8e8;
+}
+
+.bs-docs-sidenav > li > a {
+  padding: 9px 16px;
+  font-size: 13.5px;
+  color: #444;
+  border-color: #eee;
+  transition: background-color 0.15s ease, color 0.15s ease,
+              padding-left 0.15s ease;
+}
+
+.bs-docs-sidenav > li > a:hover {
+  background-color: #f0edf8;
+  color: #6b3fa0;
+  padding-left: 22px;
+  text-decoration: none;
+}
+
+.bs-docs-sidenav > .active > a,
+.bs-docs-sidenav > .active > a:hover {
+  background-color: #6b3fa0;
+  color: #fff;
+  padding-left: 16px;
+  border-color: #6b3fa0;
+}
+
+/* ── Section Headings ────────────────────────────────────── */
+
+.span9 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a2e;
+  border-bottom: 2px solid #6b3fa0;
+  padding-bottom: 6px;
+  margin-top: 44px;
+  margin-bottom: 14px;
+}
+
+.span9 h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+
+/* ── Links ───────────────────────────────────────────────── */
+
+a {
+  color: #6b3fa0;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: #4a2878;
+  text-decoration: underline;
+}
+
+/* ── Inline Code ─────────────────────────────────────────── */
+
+code {
+  background: #f2eef8;
+  color: #6b3fa0;
+  border: 1px solid #e0d6f0;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 13px;
+}
+
+/* ── Pre / Code Blocks ───────────────────────────────────── */
+
+pre {
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 13px;
+  line-height: 1.7;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  overflow-x: auto;
+}
+
+/* ── Activity Feed (.well) ───────────────────────────────── */
+
+.well {
+  background: #fff;
+  border: 1px solid #e3ddf0;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(107, 63, 160, 0.08);
+  padding: 16px 20px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c4b0e8 #f5f3fa;
+}
+
+.well::-webkit-scrollbar {
+  width: 6px;
+}
+.well::-webkit-scrollbar-track {
+  background: #f5f3fa;
+  border-radius: 6px;
+}
+.well::-webkit-scrollbar-thumb {
+  background: #c4b0e8;
+  border-radius: 6px;
+}
+
+.well ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.well ul li {
+  padding: 5px 0;
+  border-bottom: 1px solid #f0edf8;
+  font-size: 13.5px;
+  color: #555;
+}
+
+.well ul li:last-child {
+  border-bottom: none;
+}
+
+/* ── iframe (YouTube embed) ──────────────────────────────── */
+
+iframe {
+  display: block;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  margin: 12px 0 24px;
+}
+
+/* ── Ordered / Unordered Lists in Content ────────────────── */
+
+.span9 ol,
+.span9 ul {
+  padding-left: 28px;
+  margin-bottom: 18px;
+}
+
+.span9 li {
+  margin-bottom: 4px;
+}
+
+/* ── Badges / Images ─────────────────────────────────────── */
+
+p img[alt="Build status"],
+p img[src*="travis-ci"],
+p img[src*="appveyor"],
+p img[src*="gitter"] {
+  display: inline;
+  margin: 0 4px;
+  padding: 0;
+  border: none;
+  vertical-align: middle;
+  border-radius: 3px;
+}
+
+/* ── PayPal form button ──────────────────────────────────── */
+
+form[action*="paypal"] {
+  margin-top: 12px;
+}
+
+form[action*="paypal"] input[type="image"] {
+  border-radius: 6px;
+  transition: opacity 0.2s ease;
+}
+
+form[action*="paypal"] input[type="image"]:hover {
+  opacity: 0.85;
+}
+
+/* ── Paragraph spacing ───────────────────────────────────── */
+
+.span9 p {
+  margin-bottom: 14px;
+}
+
+/* ── Strong / Bold ───────────────────────────────────────── */
+
+strong {
+  color: #1a1a2e;
+}
+
+/* ── Section divider (horizontal rule) ──────────────────── */
+
+hr {
+  border: none;
+  border-top: 1px solid #e3ddf0;
+  margin: 36px 0;
+}
+
+/* ── Responsive tweaks ───────────────────────────────────── */
+
+@media (max-width: 767px) {
+  .jumbotron h1 {
+    font-size: 34px;
+  }
+  .jumbotron .lead {
+    font-size: 15px;
+  }
+  iframe {
+    width: 100%;
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .jumbotron h1 {
+    font-size: 26px;
+  }
+}
