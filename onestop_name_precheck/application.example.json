@@ -1,0 +1,40 @@
+{
+  "_說明": "名稱及所營事業登記預查申請資料。送件前請逐項核對；標示 TODO 的欄位請補上。",
+  "case_folder": "TODO_案件資料夾路徑",
+  "organization_type": "股份有限公司",
+  "names": [
+    "TODO_第1順位名稱股份有限公司",
+    "TODO_第2順位名稱股份有限公司",
+    "TODO_第3順位名稱股份有限公司"
+  ],
+  "business_items": [
+    {
+      "code": "J601010",
+      "name": "藝文服務業"
+    },
+    {
+      "code": "J602010",
+      "name": "演藝活動業"
+    },
+    {
+      "code": "ZZ99999",
+      "name": "除許可業務外，得經營法令非禁止或限制之業務"
+    }
+  ],
+  "applicant": {
+    "name": "TODO_申請人姓名",
+    "id_number": "TODO_身分證字號",
+    "phone": "TODO_電話",
+    "email": "TODO_Email",
+    "address": "TODO_戶籍或通訊地址"
+  },
+  "agent": {
+    "_說明": "事務所代理送件時填寫；本人送件請將 use_agent 設為 false",
+    "use_agent": true,
+    "name": "TODO_代理人姓名",
+    "id_number": "TODO_代理人身分證字號",
+    "phone": "TODO_事務所電話",
+    "address": "TODO_事務所地址"
+  },
+  "company_city": "TODO_公司所在縣市（決定受理機關）"
+}
